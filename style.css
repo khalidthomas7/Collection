@@ -8,50 +8,34 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f0e7d4;
-    color: #000000;
+    font-family: 'DM Sans', sans-serif;
+    background-color: #F5F0E6;
+    background-image: url("images/paper.gif");
+    background-repeat: repeat;
+    background-position: center;
+    background-size: 500px auto;
+    background-attachment: fixed;
+    color: #29251C;
     transition: background-color 0.6s ease, color 0.6s ease;
 }
 
 /* Header */
 
-header {
+.site-header {
     text-align: center;
-    padding: 60px 20px 40px;
+    padding: 65px 20px 45px;
 }
 
-header h1 {
+.site-header h1 {
+    font-family: 'Playfair Display', serif;
     font-size: 42px;
     letter-spacing: 5px;
     margin-bottom: 12px;
 }
 
-header p {
-    color: inherit;
-    opacity: 0.7;
+.site-header p {
     font-size: 15px;
-}
-
-/* Navigation */
-
-nav {
-    display: flex;
-    justify-content: center;
-    gap: 35px;
-    padding: 18px;
-    border-top: 1px solid #ddd;
-    border-bottom: 1px solid #ddd;
-}
-
-nav a {
-    text-decoration: none;
-    color: #333;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: #999;
+    opacity: 0.75;
 }
 
 /* Main Content */
@@ -62,22 +46,61 @@ main {
     padding: 40px 25px;
 }
 
-/* Introduction */
+/* Small Section Labels */
 
-.intro {
-    margin-bottom: 35px;
+.small-heading {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #8870A5;
+    margin-bottom: 16px;
 }
 
-.intro h2 {
-    font-size: 28px;
+/* Personal Introduction */
+
+.personal-intro {
+    padding: 55px 45px;
+    margin-bottom: 75px;
+    background: rgba(245, 240, 230, 0.88);
+    border: 1px solid rgba(80, 70, 50, 0.12);
+}
+
+.intro-content {
+    max-width: 700px;
+}
+
+.personal-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.personal-intro p:not(.small-heading) {
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* Gallery Heading */
+
+.section-heading {
+    margin-bottom: 35px;
+    padding: 25px;
+    background: rgba(245, 240, 230, 0.8);
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
     margin-bottom: 10px;
 }
 
-.intro p {
-    color: #777;
+.section-heading > p:last-child {
+    color: #666;
 }
 
-/* Gallery */
+/* Gallery Grid */
 
 .gallery {
     display: grid;
@@ -85,16 +108,19 @@ main {
     gap: 30px;
 }
 
+/* Artwork Cards */
+
 .artwork {
-    background: #FFFEFA;
+    background: rgba(255, 254, 250, 0.94);
     overflow: hidden;
     cursor: pointer;
-    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid rgba(50, 40, 30, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .artwork:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
 }
 
 .artwork img {
@@ -105,11 +131,12 @@ main {
 }
 
 .artwork-info {
-    padding: 18px;
+    padding: 20px;
 }
 
 .artwork-info h3 {
-    font-size: 18px;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
     margin-bottom: 8px;
 }
 
@@ -118,7 +145,7 @@ main {
     color: #888;
 }
 
-/* Gallery Fade Out */
+/* Gallery Transition */
 
 #gallery {
     opacity: 1;
@@ -138,10 +165,6 @@ main {
     align-items: center;
     min-height: 550px;
     padding: 25px;
-    background: transparent;
-    color: inherit;
-    border-radius: 3px;
-
     opacity: 0;
     transform: translateY(15px);
     transition: opacity 0.5s ease, transform 0.5s ease;
@@ -152,7 +175,7 @@ main {
     transform: translateY(0);
 }
 
-/* Left Side Text */
+/* Detail Text */
 
 .detail-text {
     padding: 20px 0;
@@ -161,29 +184,28 @@ main {
 .back-button {
     background: none;
     border: none;
+    font-family: 'DM Sans', sans-serif;
     font-size: 14px;
     color: inherit;
     opacity: 0.8;
     cursor: pointer;
     margin-bottom: 60px;
-    transition: color 0.3s;
 }
 
 .back-button:hover {
-    color: inherit;
     opacity: 1;
 }
 
 .detail-category {
     text-transform: uppercase;
-    letter-spacing: 2px;
+    letter-spacing: 3px;
     font-size: 12px;
-    color: inherit;
-    opacity: 0.75;
     margin-bottom: 15px;
+    opacity: 0.75;
 }
 
 .detail-text h2 {
+    font-family: 'Playfair Display', serif;
     font-size: 38px;
     margin-bottom: 25px;
 }
@@ -191,12 +213,11 @@ main {
 #detail-description {
     font-size: 16px;
     line-height: 1.8;
-    color: inherit;
-    opacity: 0.9;
     max-width: 450px;
+    opacity: 0.9;
 }
 
-/* Right Side Image */
+/* Detail Image */
 
 .detail-image {
     width: 100%;
@@ -212,19 +233,23 @@ main {
 /* About Section */
 
 .about {
-    margin-top: 70px;
-    padding: 35px;
-    background: #EAE4D8;
+    margin-top: 75px;
+    padding: 40px;
+    background: rgba(234, 228, 216, 0.9);
+    border: 1px solid rgba(80, 70, 50, 0.12);
 }
 
 .about h2 {
-    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 18px;
 }
 
-.about p {
-    color: #000000;
-    line-height: 1.7;
-    max-width: 700px;
+.about p:not(.small-heading) {
+    color: #555;
+    line-height: 1.9;
+    max-width: 750px;
+    margin-bottom: 12px;
 }
 
 /* Footer */
@@ -232,9 +257,10 @@ main {
 footer {
     text-align: center;
     padding: 30px;
-    background: #222;
+    background: rgba(41, 37, 28, 0.96);
     color: white;
     font-size: 13px;
+    margin-top: 60px;
 }
 
 /* Responsive Design */
@@ -259,58 +285,19 @@ footer {
         grid-template-columns: 1fr;
     }
 
-    header h1 {
+    .site-header h1 {
         font-size: 30px;
     }
 
-    nav {
-        gap: 20px;
+    .personal-intro {
+        padding: 35px 25px;
     }
-}
 
-/* Fonts */
+    .personal-intro h2 {
+        font-size: 30px;
+    }
 
-body {
-    font-family: 'DM Sans', sans-serif;
-}
-
-header h1,
-.intro h2,
-.detail-text h2,
-.artwork-info h3,
-.about h2 {
-    font-family: 'Playfair Display', serif;
-}
-
-nav {
-    font-family: 'DM Sans', sans-serif;
-    font-weight: 500;
-}
-
-.detail-category {
-    font-family: 'DM Sans', sans-serif;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-}
-
-/* Artwork Pages */
-
-.artwork-page header h1,
-.artwork-page header p,
-.artwork-page .detail-text,
-.artwork-page .detail-text h2,
-.artwork-page .detail-category,
-.artwork-page #detail-description,
-.artwork-page .back-button {
-    color: inherit;
-}
-
-.artwork-page .about {
-    background: rgba(0, 0, 0, 0.14);
-}
-
-@media (max-width: 800px) {
-    .artwork-view {
-        padding: 20px;
+    .about {
+        padding: 25px;
     }
 }
