@@ -4,96 +4,146 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Art Collection</title>
+
+    <title>My Creative Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
 
 <body>
-    <header>
-        <h1>MY COLLECTION</h1>
-        <p>A collection of my favorite artwork from previous classes.</p>
+
+    <header class="site-header">
+        <h1>MY CREATIVE SPACE</h1>
+        <p>A collection of my favorite work from previous classes.</p>
     </header>
 
     <main>
+
+        </section>
+
+        <!-- Artwork Gallery -->
         <section id="gallery">
-            <div class="intro">
-                <h2>Contents</h2>
-                <p>Explore a space of my previous projects that I loved working on in a convenient package.</p>
+
+            <div class="section-heading">
+                <p class="small-heading">THE COLLECTION</p>
+                <h2>My Work</h2>
+                <p>Seven projects, each with its own style and personality.</p>
             </div>
 
             <div class="gallery">
-                <div class="artwork" onclick="showArtwork(0)">
+
+                <article class="artwork" onclick="showArtwork(0)">
                     <img src="images/artwork1.jpg" alt="Artwork One">
                     <div class="artwork-info">
-                        <h3>Semi Abstract Panel</h3>
+                        <h3>Artwork One</h3>
+                        <p>Semi Abstract Panel</p>
                     </div>
-                </div>
+                </article>
 
-                <div class="artwork" onclick="showArtwork(1)">
+                <article class="artwork" onclick="showArtwork(1)">
                     <img src="images/artwork2.jpg" alt="Artwork Two">
                     <div class="artwork-info">
-                        <h3>Complementary/Split Complementary/Double Complementary</h3>
+                        <h3>Artwork Two</h3>
+                        <p>Complementary/Split Complementary/Double Complementary</p>
                     </div>
-                </div>
+                </article>
 
-                <div class="artwork" onclick="showArtwork(2)">
+                <article class="artwork" onclick="showArtwork(2)">
                     <img src="images/artwork3.jpg" alt="Artwork Three">
                     <div class="artwork-info">
-                        <h3>Light, Color, Time and Space</h3>
+                        <h3>Artwork Three</h3>
+                        <p>Light, Color, Time and Space</p>
                     </div>
-                </div>
+                </article>
 
-                <div class="artwork" onclick="showArtwork(3)">
+                <article class="artwork" onclick="showArtwork(3)">
                     <img src="images/artwork4.jpg" alt="Artwork Four">
                     <div class="artwork-info">
-                        <h3>The Color and Sound Project.</h3>
+                        <h3>Artwork Four</h3>
+                        <p>The Color and Sound Project</p>
                     </div>
-                </div>
+                </article>
 
-                <div class="artwork" onclick="showArtwork(4)">
+                <article class="artwork" onclick="showArtwork(4)">
                     <img src="images/artwork5.jpg" alt="Artwork Five">
                     <div class="artwork-info">
-                        <h3>Light, Color, Time and Space</h3>
+                        <h3>Artwork Five</h3>
+                        <p>Light, Color, Time and Space</p>
                     </div>
-                </div>
+                </article>
 
-                <div class="artwork" onclick="showArtwork(5)">
+                <article class="artwork" onclick="showArtwork(5)">
                     <img src="images/artwork6.jpg" alt="Artwork Six">
                     <div class="artwork-info">
-                        <h3>Light, Color, Time and Space</h3>
+                        <h3>Artwork Six</h3>
+                        <p>Light, Color, Time and Space</p>
                     </div>
-                </div>
+                </article>
+
+                <article class="artwork" onclick="showArtwork(6)">
+                    <img src="images/artwork7.jpg" alt="Artwork Seven">
+                    <div class="artwork-info">
+                        <h3>Artwork Seven</h3>
+                        <p>Single Album Covers</p>
+                    </div>
+                </article>
+
             </div>
         </section>
 
+        <!-- Artwork Detail View -->
         <section id="artwork-view" class="artwork-view">
+
             <div class="detail-text">
+
                 <button class="back-button" onclick="showGallery()">
                     ← Back to Gallery
                 </button>
 
                 <p class="detail-category" id="detail-category"></p>
+
                 <h2 id="detail-title"></h2>
+
                 <p id="detail-description"></p>
+
             </div>
 
             <div class="detail-image">
                 <img id="large-image" src="" alt="">
             </div>
+
         </section>
 
-        <section class="about" id="about">
-            <h2>About This Collection</h2>
+        <!-- About Section -->
+        <section class="about">
+            <p class="small-heading">A LITTLE MORE</p>
+
+            <h2>Why I Create</h2>
+
             <p>
-                My collection is a showcase of selected projects I created for previous classes. It includes different types of design work that I completed using Adobe Illustrator. I want to bring these projects together in one place so visitors can explore my development as a designer and see the different styles, ideas, and techniques I have experimented with. The collection is intended for people interested in my work, especially other students, designers, and anyone who wants to see my creative process.
+                I enjoy taking an idea and turning it into something visual.
+                I'm interested in trying different styles, working with color,
+                and seeing how different design choices can change a project.
+            </p>
+
+            <p>
+                This portfolio is a place to bring my projects together and
+                show some of the things I've created along the way.
             </p>
         </section>
+
     </main>
+
+    <footer>
+        <p>Designed and created by Khalid Thomas · 2026</p>
+    </footer>
+
     <script src="script.js"></script>
+
 </body>
 </html>
