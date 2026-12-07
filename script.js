@@ -5,14 +5,14 @@ const artworks = [
         image: "images/artwork1.jpg",
         color: "#B9473E",
         textColor: "#ffffff",
-        description: "An illustration depicting a semi abstract panel. The panel is an intricate, nature-inspired drawing that uses both positive and negative space."
+        description: "An illustration depicting a semi abstract panel. I was required to select your favorite color combinations from the color wheel and use them to create a semi abstract panel. This panel was meant to feature an intricate, nature-inspired drawing that skillfully engages both positive and negative space."
     },
     {
         title: "Artwork Two",
         image: "images/artwork2.jpg",
         color: "#D97836",
         textColor: "#ffffff",
-        description: "One part of a collection of three abstract panels. It uses split complementary contrast."
+        description: "One part of a collection of three abstract panels. I was required to three abstract creative panels using Complementary, Split Complementary and Double Complementary contrasts. It uses split complementary contrast."
     },
     {
         title: "Artwork Three",
@@ -24,9 +24,9 @@ const artworks = [
     {
         title: "Artwork Four",
         image: "images/artwork4.jpg",
-        color: "#668568",
-        textColor: "#ffffff",
-        description: "One part of a collection of four panels that uses a different technique. This is digital media."
+        color: "#f4b6a6",
+        textColor: "#000000",
+        description: "One part of a collection of four panels that were meant to be using a different technique. This is was digital media. My favorite of the four."
     },
     {
         title: "Artwork Five",
