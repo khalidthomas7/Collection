@@ -2,69 +2,57 @@
 const artworks = [
     {
         title: "Artwork One",
-        category: "Digital Illustration",
         image: "images/artwork1.jpg",
         color: "#B9473E",
-        textColor: "#FFFFFF",
-        description: "This artwork explores different visual ideas through the use of color, shape, and composition. It represents an experiment with digital illustration."
+        textColor: "#ffffff",
+        description: "An illustration depicting a semi abstract panel. I was required to select your favorite color combinations from the color wheel and use them to create a semi abstract panel. This panel was meant to feature an intricate, nature-inspired drawing that skillfully engages both positive and negative space."
     },
     {
         title: "Artwork Two",
-        category: "Graphic Design",
         image: "images/artwork2.jpg",
         color: "#D97836",
-        textColor: "#FFFFFF",
-        description: "This project focuses on graphic design and the relationship between different visual elements. It uses composition and contrast to communicate an idea."
+        textColor: "#ffffff",
+        description: "One part of a collection of three abstract panels. It uses split complementary contrast."
     },
     {
         title: "Artwork Three",
-        category: "Experimental Design",
         image: "images/artwork3.jpg",
         color: "#E5C44F",
-        textColor: "#29251C",
-        description: "An experimental project exploring different approaches to visual communication and creative expression."
+        textColor: "#000000",
+        description: "One part of a collection of illustrations meant to portray different times of day. This one portrays a pool table in the evening."
     },
     {
         title: "Artwork Four",
-        category: "Traditional Media",
         image: "images/artwork4.jpg",
-        color: "#858585",
-        textColor: "#FFFFFF",
-        description: "This piece explores traditional artistic techniques and the use of different materials to create an interesting composition."
+        color: "#f4b6a6",
+        textColor: "#000000",
+        description: "One part of a collection of four panels that uses a different technique. This is digital media."
     },
     {
         title: "Artwork Five",
-        category: "Typography",
         image: "images/artwork5.jpg",
         color: "#527FA8",
         textColor: "#FFFFFF",
-        description: "A project exploring typography, lettering, and the visual qualities of text."
+        description: "One part of a collection of illustrations meant to portray different times of day. This one portrays the outside of a house at night."
     },
     {
         title: "Artwork Six",
-        category: "Mixed Media",
         image: "images/artwork6.jpg",
         color: "#8870A5",
         textColor: "#FFFFFF",
-        description: "This artwork combines different visual elements and techniques to create a mixed-media composition."
+        description: "One part of a collection of illustrations meant to portray different times of day using only three colors. This one portrays a bedroom in the daytime."
     },
     {
         title: "Artwork Seven",
-        category: "Creative Exploration",
         image: "images/artwork7.jpg",
-        color: "#C47D91",
+        color: "#a3ddde",
         textColor: "#FFFFFF",
-        description: "This project explores another creative direction through visual experimentation, composition, and personal expression."
+        description: "A custom album based on another song chosen by another student."
     }
 ];
 
-const paperBackground = "url('images/paper.gif')";
-
 function showArtwork(index) {
     const artwork = artworks[index];
-
-    const gallery = document.getElementById("gallery");
-    const detail = document.getElementById("artwork-view");
 
     document.getElementById("detail-title").textContent = artwork.title;
     document.getElementById("detail-category").textContent = artwork.category;
@@ -74,10 +62,13 @@ function showArtwork(index) {
     image.src = artwork.image;
     image.alt = artwork.title;
 
-    // Switch from the animated paper background to the artwork color.
-    document.body.style.backgroundImage = "none";
+    const gallery = document.getElementById("gallery");
+    const detail = document.getElementById("artwork-view");
+
+    // Apply this artwork's background and text colors.
     document.body.style.backgroundColor = artwork.color;
     document.body.style.color = artwork.textColor;
+    document.body.classList.add("artwork-page");
 
     gallery.classList.add("fade-out");
 
@@ -107,10 +98,10 @@ function showGallery() {
         gallery.style.display = "block";
         gallery.classList.remove("fade-out");
 
-        // Restore the animated paper GIF background.
+        // Restore the ivory homepage.
         document.body.style.backgroundColor = "#F5F0E6";
-        document.body.style.backgroundImage = paperBackground;
         document.body.style.color = "#29251C";
+        document.body.classList.remove("artwork-page");
 
         window.scrollTo({
             top: 0,
