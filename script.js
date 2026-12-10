@@ -42,13 +42,6 @@ const artworks = [
         textColor: "#FFFFFF",
         description: "One part of a collection of illustrations meant to portray different times of day using only three colors. This one portrays a bedroom in the daytime."
     },
-    {
-        title: "Artwork Seven",
-        image: "images/artwork7.jpg",
-        color: "#a3ddde",
-        textColor: "#FFFFFF",
-        description: "A custom album based on another song chosen by another student."
-    }
 ];
 
 function showArtwork(index) {
