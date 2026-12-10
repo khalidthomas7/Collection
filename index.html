@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Art Collection</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+
+<body>
+    <header>
+        <h1>MY COLLECTION</h1>
+        <p>A collection of my favorite artwork from previous classes.</p>
+    </header>
+
+    <main>
+        <section id="gallery">
+            <div class="intro">
+                <h2>Contents</h2>
+                <p>Explore a space of my previous projects in a convenient package.</p>
+            </div>
+
+            <div class="gallery">
+                <div class="artwork" onclick="showArtwork(0)">
+                    <img src="images/artwork1.jpg" alt="Artwork One">
+                    <div class="artwork-info">
+                        <h3>Semi Abstract Panel</h3>
+                    </div>
+                </div>
+
+                <div class="artwork" onclick="showArtwork(1)">
+                    <img src="images/artwork2.jpg" alt="Artwork Two">
+                    <div class="artwork-info">
+                        <h3>Complementary/Split Complementary/Double Complementary</h3>
+                    </div>
+                </div>
+
+                <div class="artwork" onclick="showArtwork(2)">
+                    <img src="images/artwork3.jpg" alt="Artwork Three">
+                    <div class="artwork-info">
+                        <h3>Light, Color, Time and Space</h3>
+                    </div>
+                </div>
+
+                <div class="artwork" onclick="showArtwork(3)">
+                    <img src="images/artwork4.jpg" alt="Artwork Four">
+                    <div class="artwork-info">
+                        <h3>The Color and Sound Project.</h3>
+                    </div>
+                </div>
+
+                <div class="artwork" onclick="showArtwork(4)">
+                    <img src="images/artwork5.jpg" alt="Artwork Five">
+                    <div class="artwork-info">
+                        <h3>Light, Color, Time and Space</h3>
+                    </div>
+                </div>
+
+                <div class="artwork" onclick="showArtwork(5)">
+                    <img src="images/artwork6.jpg" alt="Artwork Six">
+                    <div class="artwork-info">
+                        <h3>Light, Color, Time and Space</h3>
+                    </div>
+                </div>
+
+                <div class="artwork" onclick="showArtwork(7)">
+                    <img src="images/artwork7.jpg" alt="Artwork Seven">
+                    <div class="artwork-info">
+                        <h3>Single Album Covers</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="artwork-view" class="artwork-view">
+            <div class="detail-text">
+                <button class="back-button" onclick="showGallery()">
+                    ← Back to Gallery
+                </button>
+
+                <p class="detail-category" id="detail-category"></p>
+                <h2 id="detail-title"></h2>
+                <p id="detail-description"></p>
+            </div>
+
+            <div class="detail-image">
+                <img id="large-image" src="" alt="">
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2>About This Collection</h2>
+            <p>
+                My collection is a showcase of selected projects I created for previous classes. It includes different types of design work that I completed using Adobe Illustrator. I want to bring these projects together in one place so visitors can explore my development as a designer and see the different styles, ideas, and techniques I have experimented with. The collection is intended for people interested in my work, especially other students, designers, and anyone who wants to see my creative process.
+            </p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
