@@ -19,28 +19,28 @@ const artworks = [
         image: "images/artwork3.jpg",
         color: "#E5C44F",
         textColor: "#000000",
-        description: "One part of a collection of illustrations meant to portray different times of day. This one portrays a pool table in the evening."
+        description: "One part of a collection of illustrations meant to portray different times of day. This one portrays a pool table in the evening based off my grandpa's house all the way in Virginia."
     },
     {
         title: "Artwork Four",
         image: "images/artwork4.jpg",
         color: "#f4b6a6",
         textColor: "#000000",
-        description: "One part of a collection of four panels that uses a different technique. This is digital media."
+        description: "One part of a collection of four panels that was meant to uses a different technique. This one is digital media."
     },
     {
         title: "Artwork Five",
         image: "images/artwork5.jpg",
         color: "#527FA8",
         textColor: "#FFFFFF",
-        description: "One part of a collection of illustrations meant to portray different times of day. This one portrays the outside of a house at night."
+        description: "One part of a collection of illustrations meant to portray different times of day. This one portrays the outside of a house at night. My dad had a set of plants outside our house"
     },
     {
         title: "Artwork Six",
         image: "images/artwork6.jpg",
         color: "#8870A5",
         textColor: "#FFFFFF",
-        description: "One part of a collection of illustrations meant to portray different times of day using only three colors. This one portrays a bedroom in the daytime."
+        description: "One part of a collection of illustrations meant to portray different times of day using only three colors. This one portrays my bedroom in the daytime using the color purple."
     },
 ];
 
