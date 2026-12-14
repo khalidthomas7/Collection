@@ -33,7 +33,7 @@ const artworks = [
         image: "images/artwork5.jpg",
         color: "#527FA8",
         textColor: "#FFFFFF",
-        description: "One part of a collection of illustrations meant to portray different times of day. This one portrays the outside of a house at night. My dad had a set of plants outside our house"
+        description: "One part of a collection of illustrations meant to portray different times of day. This one portrays the outside of a house at night. My dad had a set of plants outside our house that i used to base this piece off of."
     },
     {
         title: "Artwork Six",
